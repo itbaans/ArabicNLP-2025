@@ -1,0 +1,2 @@
+trained_models/*.pth filter=lfs diff=lfs merge=lfs -text
+QCRI_ARABIC_FOLDER/embeddings.json filter=lfs diff=lfs merge=lfs -text
